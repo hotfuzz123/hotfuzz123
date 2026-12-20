@@ -44,11 +44,17 @@
 <!-- Connect -->
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> Connect With Me
 
-<div align="left">
-  <a href="mailto:hotfuzzpro123@gmail.com"><img width="55px" src="https://raw.githubusercontent.com/JoshuaThadi/JoshuaThadi/main/icons/gmail_new_logo.png" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/thanhphan123/" target="_blank"><img width="55px" src="https://raw.githubusercontent.com/JoshuaThadi/JoshuaThadi/main/icons/linkedin-blue.png" alt="LinkedIn" /></a>
-  <a href="#" target="_blank"><img width="57px" src="https://raw.githubusercontent.com/JoshuaThadi/JoshuaThadi/main/icons/youtube-red1.png" alt="YouTube" /></a>
-</div>
+
+<p align="center">
+  <a href="mailto:hotfuzzpro123@gmail.com"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40"/></a>
+  <a href="https://www.linkedin.com/in/thanhphan123/"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40"/></a>
+  <a href="#"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Twitter.svg" alt="Twitter" width="40"/></a>
+  <a href="#"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Youtube.svg" alt="YouTube" width="40"/></a>
+  <a href="#"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" /></a>
+</p>
+<p align="center">
+  <a href='https://ko-fi.com/D1D61T3MGA' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+</p>
 
 <br>
 
@@ -103,22 +109,17 @@
 <!-- Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<!-- GitHub Stats -->
-## 📊 GitHub Analytics
+## 📊 GitHub Stats
 
 <p align="center">
   <a href="https://github.com/hotfuzz123">
-    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=hotfuzz123&show_icons=true&theme=nord&hide_border=true&bg_color=0D1117&title_color=5e81ac&icon_color=bf616a&text_color=c9d1d9&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=hotfuzz123&layout=compact&theme=nord&hide_border=true&bg_color=0D1117&title_color=5e81ac&text_color=c9d1d9"/>
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=hotfuzz123&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="hotfuzz123's GitHub Stats" />
   </a>
-</p>
-
-
-
-<!-- Activity Graph -->
-<p align="center">
+  <br>
+  <img src="https://streak-stats.demolab.com/?user=hotfuzz123&theme=radical&hide_border=true&cache_seconds=86400" alt="hotfuzz123's GitHub Streak" width="49%" />
+  <br>
   <a href="https://github.com/hotfuzz123">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=hotfuzz123&bg_color=0d1117&color=5e81ac&line=bf616a&point=5e81ac&area=true&hide_border=true" />
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=hotfuzz123&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
@@ -132,7 +133,8 @@
 
 <p align="center">
   <a href="https://github.com/hotfuzz123">
-    <img src="https://github-trophies.vercel.app/?username=hotfuzz123&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=10"/>
+    <!-- <img src="https://trophy.ryglcloud.net/?username=hotfuzz123&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Phan Phu Thanh's GitHub Trophies" /> -->
+    <img src="https://github-trophies.vercel.app/?username=hotfuzz123&theme=radical&no-frame=true&no-bg=true&column=6&margin-w=10"/>
   </a>
 </p>
 
@@ -150,7 +152,8 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
 </p>
 
----
+<!-- Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <p align="center">
   <i>✨ Let's build something amazing together! ✨</i>
